@@ -1,0 +1,348 @@
+export type Product = {
+  id: string
+  name: string
+  price: number
+  originalPrice?: number
+  category: string
+  image: string
+  alt: string
+  description: string
+  sizes: string[]
+  colors: string[]
+  isNew?: boolean
+  isSale?: boolean
+}
+
+export type Collection = {
+  slug: string
+  title: string
+  description: string
+  longDescription: string
+  image: string
+  products: Product[]
+}
+
+export const collections: Collection[] = [
+  {
+    slug: "essential-wardrobe",
+    title: "에센셜 워드로브",
+    description: "일상의 우아함을 위한 시대를 초월한 아이템",
+    longDescription:
+      "매일의 일상을 특별하게 만드는 클래식 피스 컬렉션입니다. 트렌드를 초월한 디자인과 최고급 소재로 제작되어, 어떤 상황에서도 완벽한 스타일을 연출할 수 있습니다.",
+    image: "/images/collection-1.jpg",
+    products: [
+      {
+        id: "ew-001",
+        name: "클래식 울 코트",
+        price: 398000,
+        category: "아우터",
+        image: "/images/collection-1.jpg",
+        alt: "클래식 울 코트",
+        description: "최고급 캐시미어 울 소재로 제작된 타임리스 코트. 어떤 스타일에도 자연스럽게 매치됩니다.",
+        sizes: ["XS", "S", "M", "L", "XL"],
+        colors: ["카멜", "블랙", "그레이"],
+        isNew: true,
+      },
+      {
+        id: "ew-002",
+        name: "화이트 코튼 셔츠",
+        price: 128000,
+        category: "상의",
+        image: "/images/hero-fashion.jpg",
+        alt: "화이트 코튼 셔츠",
+        description: "이집트산 100% 코튼으로 제작된 클래식 화이트 셔츠. 드레시하게도, 캐주얼하게도 연출 가능합니다.",
+        sizes: ["XS", "S", "M", "L", "XL", "XXL"],
+        colors: ["화이트", "라이트블루"],
+      },
+      {
+        id: "ew-003",
+        name: "테일러드 슬랙스",
+        price: 198000,
+        category: "하의",
+        image: "/images/collection-2.jpg",
+        alt: "테일러드 슬랙스",
+        description: "정밀한 테일러링으로 완성된 슬랙스. 실루엣을 아름답게 살려주는 프리미엄 울 혼방 소재.",
+        sizes: ["XS", "S", "M", "L", "XL"],
+        colors: ["네이비", "차콜", "베이지"],
+      },
+      {
+        id: "ew-004",
+        name: "캐시미어 니트 스웨터",
+        price: 258000,
+        originalPrice: 328000,
+        category: "상의",
+        image: "/images/about-story.jpg",
+        alt: "캐시미어 니트 스웨터",
+        description: "몽골산 100% 캐시미어로 제작된 부드러운 스웨터. 보온성과 우아함을 동시에 갖췄습니다.",
+        sizes: ["S", "M", "L", "XL"],
+        colors: ["아이보리", "베이지", "버건디"],
+        isSale: true,
+      },
+      {
+        id: "ew-005",
+        name: "스트레이트 데님 팬츠",
+        price: 168000,
+        category: "하의",
+        image: "/images/collection-3.jpg",
+        alt: "스트레이트 데님 팬츠",
+        description: "일본산 셀비지 데님으로 제작된 클래식 스트레이트 컷 팬츠.",
+        sizes: ["XS", "S", "M", "L", "XL"],
+        colors: ["인디고", "블랙"],
+        isNew: true,
+      },
+      {
+        id: "ew-006",
+        name: "실크 블라우스",
+        price: 228000,
+        category: "상의",
+        image: "/images/hero-fashion.jpg",
+        alt: "실크 블라우스",
+        description: "이탈리아산 100% 실크로 제작된 우아한 블라우스. 은은한 광택이 세련된 분위기를 연출합니다.",
+        sizes: ["XS", "S", "M", "L"],
+        colors: ["아이보리", "블ush핑크", "네이비"],
+      },
+      {
+        id: "ew-007",
+        name: "울 블레이저",
+        price: 348000,
+        category: "아우터",
+        image: "/images/collection-1.jpg",
+        alt: "울 블레이저",
+        description: "구조적인 실루엣의 테일러드 블레이저. 비즈니스부터 캐주얼까지 다양하게 활용 가능합니다.",
+        sizes: ["XS", "S", "M", "L", "XL"],
+        colors: ["블랙", "네이비", "체크"],
+      },
+      {
+        id: "ew-008",
+        name: "A라인 미디 스커트",
+        price: 148000,
+        originalPrice: 178000,
+        category: "하의",
+        image: "/images/collection-2.jpg",
+        alt: "A라인 미디 스커트",
+        description: "우아한 A라인 실루엣의 미디 스커트. 모든 체형에 잘 어울리는 플레어 스타일.",
+        sizes: ["XS", "S", "M", "L", "XL"],
+        colors: ["블랙", "베이지", "네이비"],
+        isSale: true,
+      },
+    ],
+  },
+  {
+    slug: "urban-edge",
+    title: "어반 엣지",
+    description: "현대 도시를 위한 컨템포러리 디자인",
+    longDescription:
+      "도시의 역동적인 에너지를 담은 컨템포러리 컬렉션입니다. 현대적인 실루엣과 혁신적인 소재로 도시 생활의 다양한 순간에 어울리는 스타일을 제안합니다.",
+    image: "/images/collection-2.jpg",
+    products: [
+      {
+        id: "ue-001",
+        name: "오버사이즈 트렌치코트",
+        price: 458000,
+        category: "아우터",
+        image: "/images/collection-2.jpg",
+        alt: "오버사이즈 트렌치코트",
+        description: "클래식 트렌치코트를 현대적으로 재해석한 오버사이즈 실루엣. 도시적인 감성을 완성합니다.",
+        sizes: ["S", "M", "L", "XL"],
+        colors: ["베이지", "블랙", "올리브"],
+        isNew: true,
+      },
+      {
+        id: "ue-002",
+        name: "크롭 레더 재킷",
+        price: 528000,
+        category: "아우터",
+        image: "/images/collection-3.jpg",
+        alt: "크롭 레더 재킷",
+        description: "이탈리아산 소프트 레더로 제작된 크롭 재킷. 엣지 있는 스타일의 완성입니다.",
+        sizes: ["XS", "S", "M", "L"],
+        colors: ["블랙", "브라운"],
+        isNew: true,
+      },
+      {
+        id: "ue-003",
+        name: "와이드 레그 팬츠",
+        price: 218000,
+        category: "하의",
+        image: "/images/hero-fashion.jpg",
+        alt: "와이드 레그 팬츠",
+        description: "여유로운 실루엣의 와이드 레그 팬츠. 편안함과 세련됨을 동시에 추구합니다.",
+        sizes: ["XS", "S", "M", "L", "XL"],
+        colors: ["블랙", "카키", "크림"],
+      },
+      {
+        id: "ue-004",
+        name: "그래픽 오버핏 티셔츠",
+        price: 98000,
+        originalPrice: 128000,
+        category: "상의",
+        image: "/images/collection-1.jpg",
+        alt: "그래픽 오버핏 티셔츠",
+        description: "아티스틱한 그래픽 디자인의 오버사이즈 티셔츠. 스트리트 감성을 담았습니다.",
+        sizes: ["S", "M", "L", "XL", "XXL"],
+        colors: ["화이트", "블랙", "그레이"],
+        isSale: true,
+      },
+      {
+        id: "ue-005",
+        name: "카고 팬츠",
+        price: 198000,
+        category: "하의",
+        image: "/images/about-story.jpg",
+        alt: "카고 팬츠",
+        description: "기능성과 스타일을 결합한 카고 팬츠. 다양한 포켓 디테일이 실용적입니다.",
+        sizes: ["XS", "S", "M", "L", "XL"],
+        colors: ["카키", "블랙", "그레이"],
+      },
+      {
+        id: "ue-006",
+        name: "후디 스웨트셔츠",
+        price: 168000,
+        category: "상의",
+        image: "/images/collection-2.jpg",
+        alt: "후디 스웨트셔츠",
+        description: "고급 면 혼방 소재의 프리미엄 후디. 캐주얼하면서도 세련된 룩을 완성합니다.",
+        sizes: ["S", "M", "L", "XL", "XXL"],
+        colors: ["그레이", "블랙", "네이비"],
+      },
+      {
+        id: "ue-007",
+        name: "미니멀 크롭 탑",
+        price: 88000,
+        category: "상의",
+        image: "/images/collection-3.jpg",
+        alt: "미니멀 크롭 탑",
+        description: "심플하고 모던한 크롭 탑. 다양한 스타일링에 활용할 수 있는 베이식 아이템.",
+        sizes: ["XS", "S", "M", "L"],
+        colors: ["화이트", "블랙", "베이지"],
+      },
+      {
+        id: "ue-008",
+        name: "슬릿 미디 스커트",
+        price: 178000,
+        originalPrice: 228000,
+        category: "하의",
+        image: "/images/hero-fashion.jpg",
+        alt: "슬릿 미디 스커트",
+        description: "옆 슬릿 디테일의 미디 스커트. 모던한 감각과 페미닌한 매력을 동시에.",
+        sizes: ["XS", "S", "M", "L", "XL"],
+        colors: ["블랙", "그레이", "화이트"],
+        isSale: true,
+      },
+    ],
+  },
+  {
+    slug: "atelier-selection",
+    title: "아틀리에 셀렉션",
+    description: "특별한 순간을 위한 핸드크래프트 럭셔리",
+    longDescription:
+      "장인의 손길로 완성된 럭셔리 컬렉션입니다. 세계 최고급 소재와 전통적인 쿠튀르 기법으로 제작된 각 피스는 특별한 순간을 영원히 기억에 남길 우아함을 선사합니다.",
+    image: "/images/collection-3.jpg",
+    products: [
+      {
+        id: "as-001",
+        name: "이브닝 실크 가운",
+        price: 1280000,
+        category: "드레스",
+        image: "/images/collection-3.jpg",
+        alt: "이브닝 실크 가운",
+        description: "이탈리아산 최고급 실크로 제작된 이브닝 가운. 파티와 특별한 행사에 완벽합니다.",
+        sizes: ["XS", "S", "M", "L"],
+        colors: ["챔페인", "블랙", "버건디"],
+        isNew: true,
+      },
+      {
+        id: "as-002",
+        name: "쿠튀르 칵테일 드레스",
+        price: 890000,
+        category: "드레스",
+        image: "/images/hero-fashion.jpg",
+        alt: "쿠튀르 칵테일 드레스",
+        description: "핸드 피니싱으로 완성된 쿠튀르 라인 칵테일 드레스. 우아한 실루엣과 정교한 디테일.",
+        sizes: ["XS", "S", "M", "L"],
+        colors: ["블랙", "네이비", "에메랄드"],
+        isNew: true,
+      },
+      {
+        id: "as-003",
+        name: "핸드 임브로이더리 블라우스",
+        price: 528000,
+        category: "상의",
+        image: "/images/about-story.jpg",
+        alt: "핸드 임브로이더리 블라우스",
+        description: "장인이 직접 수놓은 정교한 자수 디테일의 블라우스. 단 하나뿐인 특별함.",
+        sizes: ["XS", "S", "M", "L"],
+        colors: ["아이보리", "블ush핑크"],
+      },
+      {
+        id: "as-004",
+        name: "테일러드 팬츠 수트",
+        price: 1480000,
+        originalPrice: 1680000,
+        category: "세트",
+        image: "/images/collection-1.jpg",
+        alt: "테일러드 팬츠 수트",
+        description: "영국산 울로 핸드 테일러링한 고급 팬츠 수트. 완벽한 실루엣을 위해 맞춤 제작 가능.",
+        sizes: ["XS", "S", "M", "L", "XL"],
+        colors: ["네이비", "블랙", "차콜"],
+        isSale: true,
+      },
+      {
+        id: "as-005",
+        name: "캐시미어 케이프",
+        price: 768000,
+        category: "아우터",
+        image: "/images/collection-2.jpg",
+        alt: "캐시미어 케이프",
+        description: "스코틀랜드산 최고급 캐시미어로 제작된 우아한 케이프. 드라마틱한 실루엣이 특징.",
+        sizes: ["ONE SIZE"],
+        colors: ["카멜", "아이보리", "블랙"],
+      },
+      {
+        id: "as-006",
+        name: "레이스 이브닝 스커트",
+        price: 628000,
+        category: "하의",
+        image: "/images/collection-3.jpg",
+        alt: "레이스 이브닝 스커트",
+        description: "프랑스산 란제리 레이스로 제작된 미디 스커트. 섬세하고 로맨틱한 분위기.",
+        sizes: ["XS", "S", "M", "L"],
+        colors: ["아이보리", "블랙"],
+      },
+      {
+        id: "as-007",
+        name: "비즈 임벨리쉬 탑",
+        price: 458000,
+        category: "상의",
+        image: "/images/hero-fashion.jpg",
+        alt: "비즈 임벨리쉬 탑",
+        description: "수작업으로 비즈를 장식한 화려한 탑. 파티와 특별한 자리를 위한 아이템.",
+        sizes: ["XS", "S", "M", "L"],
+        colors: ["블랙", "골드", "실버"],
+        isNew: true,
+      },
+      {
+        id: "as-008",
+        name: "새틴 미디 드레스",
+        price: 748000,
+        originalPrice: 898000,
+        category: "드레스",
+        image: "/images/collection-1.jpg",
+        alt: "새틴 미디 드레스",
+        description: "고급 새틴 소재의 우아한 미디 드레스. 몸의 라인을 아름답게 살려주는 바이어스 컷.",
+        sizes: ["XS", "S", "M", "L"],
+        colors: ["샴페인", "에메랄드", "버건디"],
+        isSale: true,
+      },
+    ],
+  },
+]
+
+export function getCollectionBySlug(slug: string): Collection | undefined {
+  return collections.find((c) => c.slug === slug)
+}
+
+export function getAllCategories(products: Product[]): string[] {
+  const categories = products.map((p) => p.category)
+  return ["전체", ...Array.from(new Set(categories))]
+}
